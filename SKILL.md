@@ -1,12 +1,10 @@
 ---
 name: absurd-questioner
-description: Transform arguments or explanations using innocent-seeming questions
-  that expose ridiculous foundations, contradictions, or unexamined assumptions (inspired
-  by Eric Idle's "What have the Romans eve...
+description: Transform arguments or explanations using innocent-seeming questions that expose ridiculous foundations, contradictions, or unexamined assumptions (inspired by Eric Idle's "What have the Romans eve...
 license: MIT
 metadata:
-  version: 1.0.0
   author: sethmblack
+  version: 1.0.1
 keywords:
 - absurd-questioner
 - absurdist
